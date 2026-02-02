@@ -1,0 +1,237 @@
+THE TRANQUILITÉ - Complete Folder Structure
+═══════════════════════════════════════════════════════════════
+
+THE-TRANQUILITE/
+│
+├── 📚 DOCUMENTATION FILES (Read these first!)
+│   ├── README.md                          # Project overview and features
+│   ├── GETTING-STARTED.md                 # Quick start guide (START HERE!)
+│   ├── SETUP.md                           # Detailed setup instructions
+│   ├── DEPLOYMENT.md                      # How to deploy your site
+│   ├── CUSTOMIZATION-CHECKLIST.md         # Complete customization checklist
+│   ├── PROJECT-SUMMARY.md                 # Project summary and statistics
+│   └── FOLDER-STRUCTURE.txt               # This file
+│
+├── 📱 APP DIRECTORY (Next.js pages)
+│   ├── layout.tsx                         # Root layout (wraps all pages)
+│   ├── page.tsx                           # Home page (/)
+│   ├── globals.css                        # Global styles and fonts
+│   │
+│   ├── about/
+│   │   └── page.tsx                       # About page (/about)
+│   │
+│   ├── rooms/
+│   │   └── page.tsx                       # Rooms & Suites page (/rooms)
+│   │
+│   ├── gallery/
+│   │   └── page.tsx                       # Gallery page (/gallery)
+│   │
+│   └── contact/
+│       └── page.tsx                       # Contact page (/contact)
+│
+├── 🧩 COMPONENTS (Reusable React components)
+│   ├── Navbar.tsx                         # Navigation bar with scroll effects
+│   ├── Footer.tsx                         # Footer with links and social
+│   ├── HeroSection.tsx                    # Homepage hero with parallax
+│   ├── IntroSection.tsx                   # Luxury introduction section
+│   ├── FeaturedRooms.tsx                  # Featured rooms showcase
+│   ├── AmenitiesSection.tsx               # Amenities grid with icons
+│   ├── ShowcaseSection.tsx                # Image showcase with stats
+│   ├── CTASection.tsx                     # Call-to-action with WhatsApp
+│   ├── RoomCard.tsx                       # Individual room card component
+│   ├── GalleryGrid.tsx                    # Masonry gallery with lightbox
+│   └── AnimatedSection.tsx                # Reusable animation wrapper
+│
+├── 📦 PUBLIC (Static files - add your images here!)
+│   ├── robots.txt                         # SEO robots file
+│   └── [Add your images here]             # Create folders like:
+│       ├── images/
+│       │   ├── hero/                      # Hero images
+│       │   ├── rooms/                     # Room photos
+│       │   ├── gallery/                   # Gallery images
+│       │   └── about/                     # About page images
+│       └── logo.png                       # Your logo (optional)
+│
+├── ⚙️ CONFIGURATION FILES (Don't delete these!)
+│   ├── next.config.js                     # Next.js configuration
+│   ├── tailwind.config.ts                 # Tailwind CSS configuration
+│   ├── tsconfig.json                      # TypeScript configuration
+│   ├── postcss.config.js                  # PostCSS configuration
+│   ├── package.json                       # Project dependencies
+│   ├── package-lock.json                  # Dependency lock file
+│   ├── .eslintrc.json                     # ESLint configuration
+│   ├── .gitignore                         # Git ignore rules
+│   └── .npmrc                             # NPM configuration
+│
+└── 🗂️ GENERATED FOLDERS (Created automatically)
+    ├── node_modules/                      # Installed packages (don't edit)
+    ├── .next/                             # Next.js build cache (don't edit)
+    └── out/                               # Production build output (after npm run build)
+
+
+═══════════════════════════════════════════════════════════════
+KEY FILES TO CUSTOMIZE
+═══════════════════════════════════════════════════════════════
+
+🔴 HIGH PRIORITY - Update these first:
+
+1. components/Footer.tsx
+   → Update: Phone, Email, Address, Social links
+
+2. app/contact/page.tsx
+   → Update: Contact info, Google Maps embed, WhatsApp number
+
+3. components/CTASection.tsx
+   → Update: WhatsApp number
+
+4. app/rooms/page.tsx
+   → Update: Room information, descriptions, images
+
+5. components/FeaturedRooms.tsx
+   → Update: Featured room images and descriptions
+
+6. components/GalleryGrid.tsx
+   → Update: Gallery images
+
+7. app/about/page.tsx
+   → Update: Villa story and philosophy
+
+8. app/layout.tsx
+   → Update: Site metadata (title, description)
+
+
+🟡 MEDIUM PRIORITY - Update when ready:
+
+9. components/HeroSection.tsx
+   → Update: Hero image and headline
+
+10. components/IntroSection.tsx
+    → Update: Introduction text
+
+11. components/AmenitiesSection.tsx
+    → Update: Amenities list
+
+12. tailwind.config.ts
+    → Update: Colors (if needed)
+
+
+═══════════════════════════════════════════════════════════════
+PAGES & THEIR COMPONENTS
+═══════════════════════════════════════════════════════════════
+
+HOME PAGE (app/page.tsx)
+├── HeroSection.tsx           # Fullscreen hero
+├── IntroSection.tsx          # Introduction
+├── FeaturedRooms.tsx         # Featured rooms
+├── AmenitiesSection.tsx      # Amenities grid
+├── ShowcaseSection.tsx       # Image showcase
+└── CTASection.tsx            # WhatsApp CTA
+
+ABOUT PAGE (app/about/page.tsx)
+└── Uses AnimatedSection.tsx for scroll animations
+
+ROOMS PAGE (app/rooms/page.tsx)
+└── Uses RoomCard.tsx for each room
+
+GALLERY PAGE (app/gallery/page.tsx)
+└── Uses GalleryGrid.tsx for image grid
+
+CONTACT PAGE (app/contact/page.tsx)
+└── Standalone page with contact info and map
+
+ALL PAGES USE:
+├── Navbar.tsx (top)
+└── Footer.tsx (bottom)
+
+
+═══════════════════════════════════════════════════════════════
+QUICK COMMANDS
+═══════════════════════════════════════════════════════════════
+
+Install dependencies:
+$ npm install
+
+Start development server:
+$ npm run dev
+→ Opens at http://localhost:3000
+
+Build for production:
+$ npm run build
+→ Creates 'out/' folder
+
+Check code quality:
+$ npm run lint
+
+
+═══════════════════════════════════════════════════════════════
+WHERE TO ADD YOUR CONTENT
+═══════════════════════════════════════════════════════════════
+
+📸 IMAGES
+Add to: public/images/
+Example structure:
+  public/
+  └── images/
+      ├── hero-main.jpg
+      ├── rooms/
+      │   ├── serenity-suite.jpg
+      │   ├── garden-villa.jpg
+      │   └── ...
+      ├── gallery/
+      │   ├── photo-1.jpg
+      │   ├── photo-2.jpg
+      │   └── ...
+      └── about/
+          ├── villa-exterior.jpg
+          └── ...
+
+📝 TEXT CONTENT
+Edit directly in:
+  - app/page.tsx (home page)
+  - app/about/page.tsx (about page)
+  - app/rooms/page.tsx (rooms page)
+  - app/contact/page.tsx (contact page)
+
+🎨 STYLES
+Main style file: app/globals.css
+Tailwind config: tailwind.config.ts
+
+⚙️ SETTINGS
+Next.js config: next.config.js
+TypeScript config: tsconfig.json
+
+
+═══════════════════════════════════════════════════════════════
+DEPLOYMENT OUTPUT
+═══════════════════════════════════════════════════════════════
+
+After running 'npm run build', you'll get:
+
+out/
+├── index.html                 # Home page
+├── about.html                 # About page
+├── rooms.html                 # Rooms page
+├── gallery.html               # Gallery page
+├── contact.html               # Contact page
+├── _next/                     # Assets (CSS, JS, images)
+└── ...
+
+→ Upload the entire 'out/' folder to your hosting provider
+
+
+═══════════════════════════════════════════════════════════════
+TIPS
+═══════════════════════════════════════════════════════════════
+
+✅ Always test after making changes
+✅ Keep backups of original files
+✅ Optimize images before adding (< 500KB each)
+✅ Use the CUSTOMIZATION-CHECKLIST.md
+✅ Read GETTING-STARTED.md first
+✅ Follow DEPLOYMENT.md when ready to launch
+
+═══════════════════════════════════════════════════════════════
+
+For detailed information, see the documentation files in the root directory.
+
+Happy customizing! 🎨✨
